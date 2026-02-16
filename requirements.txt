@@ -1,0 +1,17 @@
+# Polymarket BTC 5分アービトラージBot - 依存パッケージ
+
+# Polymarket CLOBクライアント
+py-clob-client>=0.2.5
+
+# WebSocket
+websockets>=13.0
+
+# HTTPリクエスト
+requests>=2.31.0
+aiohttp>=3.9.0
+
+# 環境変数管理
+python-dotenv>=1.0.0
+
+# 非同期処理
+asyncio>=3.4.3
